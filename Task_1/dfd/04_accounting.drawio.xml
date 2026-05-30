@@ -1,0 +1,84 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="As-Is" id="04_accounting_as_is">
+    <mxGraphModel dx="1533" dy="961" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;verticalAlign=top;" value="Граница: бэк-офис" vertex="1">
+          <mxGeometry height="650" width="1000" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Бухгалтер" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1.0&#xa;Процессинг платежей" vertex="1">
+          <mxGeometry height="80" width="150" x="430" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="2.0&#xa;Сверка с ТМЦ" vertex="1">
+          <mxGeometry height="80" width="130" x="740" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D1: 1С Бухгалтерия" vertex="1">
+          <mxGeometry height="50" width="160" x="425" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D2: 1С Торговля и склад" vertex="1">
+          <mxGeometry height="50" width="180" x="715" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Кадровые ПДн (в 1С)" vertex="1">
+          <mxGeometry height="50" width="160" x="60" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="e1" style="endArrow=classic;html=1;rounded=0;" target="p1" value="Обработка платежей">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;rounded=0;" target="d1" value="ПДн в проводках">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="d1" style="endArrow=classic;html=1;rounded=0;" target="p2" value="OLE обмен">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="d2" value="ТМЦ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="d1" value="Зарплата, кадры">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="To-Be" id="04_accounting_to_be">
+    <mxGraphModel dx="1839" dy="1153" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;verticalAlign=top;" value="Граница: бэк-офис" vertex="1">
+          <mxGeometry height="650" width="1000" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Бухгалтер" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1.0&#xa;Процессинг" vertex="1">
+          <mxGeometry height="80" width="130" x="370" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="2.0&#xa;Интеграция ТМЦ" vertex="1">
+          <mxGeometry height="80" width="130" x="740" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D1: 1С (клиент-сервер)" vertex="1">
+          <mxGeometry height="50" width="170" x="350" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D2: 1С Склад" vertex="1">
+          <mxGeometry height="50" width="140" x="735" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="e1" style="endArrow=classic;html=1;rounded=0;" target="p1" value="Роль бухгалтера [RBAC]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;rounded=0;" target="d1" value="Платежи [audit]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="d1" style="endArrow=classic;html=1;rounded=0;" target="p2" value="Защищённый обмен">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="d2" value="ТМЦ без ПДн пациентов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

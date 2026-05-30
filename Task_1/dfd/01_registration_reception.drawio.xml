@@ -1,0 +1,128 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="As-Is" id="01_registration_reception_as_is">
+    <mxGraphModel dx="1268" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;verticalAlign=top;" value="Граница: офис «Медикаменте» (LAN)" vertex="1">
+          <mxGeometry height="720" width="1080" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="60" width="160" x="60" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1.0&#xa;Регистрация&#xa;пациента" vertex="1">
+          <mxGeometry height="80" width="120" x="465" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="2.0&#xa;Запись на приём" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="3.0&#xa;Создание папки&#xa;и файлов карты" vertex="1">
+          <mxGeometry height="80" width="140" x="70" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D1: Patients.xlsx" vertex="1">
+          <mxGeometry height="50" width="140" x="870" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D2: Journal-Doctor-FIO" vertex="1">
+          <mxGeometry height="50" width="160" x="860" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D3: Папка Pacient*-FIO-BD" vertex="1">
+          <mxGeometry height="50" width="180" x="465" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="e1" style="endArrow=classic;html=1;rounded=0;" target="e2" value="Анкета: ФИО, ДР, телефон, e-mail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="p1" value="Ввод в реестр">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;rounded=0;" target="d1" value="ПДн пациента">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="p2" value="Данные записи">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="d2" value="ФИО, дата/время приёма">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" edge="1" parent="1" source="d1" style="endArrow=classic;html=1;rounded=0;" target="p2" value="Идентификатор пациента">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f8" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="p3" value="Скан договора, документы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f9" edge="1" parent="1" source="p3" style="endArrow=classic;html=1;rounded=0;" target="d3" value="PDF/JPG медкарта">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="To-Be" id="01_registration_reception_to_be">
+    <mxGraphModel dx="1268" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;verticalAlign=top;" value="Граница: офис (LAN + политики безопасности)" vertex="1">
+          <mxGeometry height="720" width="1080" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="60" width="160" x="60" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1.0&#xa;Регистрация" vertex="1">
+          <mxGeometry height="80" width="120" x="525" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="2.0&#xa;Запись" vertex="1">
+          <mxGeometry height="80" width="120" x="525" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="3.0&#xa;Карта" vertex="1">
+          <mxGeometry height="80" width="120" x="905" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="6s_61iq4RJ4jU_PrLIJ5-3" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6s_61iq4RJ4jU_PrLIJ5-4" connectable="0" parent="6s_61iq4RJ4jU_PrLIJ5-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ПДн" vertex="1">
+          <mxGeometry relative="1" x="-0.1408" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D1: CRM / БД (шифр.)" vertex="1">
+          <mxGeometry height="50" width="150" x="890" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D2: Журнал (RBAC)" vertex="1">
+          <mxGeometry height="50" width="140" x="515" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D3: Хранилище карт (теги)" vertex="1">
+          <mxGeometry height="50" width="180" x="875" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="e1" style="endArrow=classic;html=1;rounded=0;" target="p1" value="Минимальный набор ПДн [TLS]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="p1" value="Ввод + согласие">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;rounded=0;" target="d1" value="ПДн [шифрование, pii.basic]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="p2" value="Запись [RBAC]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="d2" value="Слот приёма [audit]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" edge="1" parent="1" source="p3" style="endArrow=classic;html=1;rounded=0;" target="d3" value="Документы [теги, без ФИО в имени]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6s_61iq4RJ4jU_PrLIJ5-2" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="d1" value="Данные записи">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="486" as="sourcePoint" />
+            <mxPoint x="1007" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

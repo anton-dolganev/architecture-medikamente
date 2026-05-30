@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="As-Is" id="03_payment_as_is">
+    <mxGraphModel dx="1839" dy="1153" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;verticalAlign=top;" value="Граница: офис" vertex="1">
+          <mxGeometry height="700" width="1050" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Кассир" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1.0&#xa;Приём оплаты" vertex="1">
+          <mxGeometry height="80" width="120" x="290" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="2.0&#xa;Фискализация" vertex="1">
+          <mxGeometry height="80" width="120" x="540" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="3.0&#xa;Учёт в 1С / Excel" vertex="1">
+          <mxGeometry height="80" width="140" x="860" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D1: ККМ" vertex="1">
+          <mxGeometry height="50" width="100" x="550" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D2: 1С Бухгалтерия" vertex="1">
+          <mxGeometry height="50" width="140" x="690" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D3: Excel кассира" vertex="1">
+          <mxGeometry height="50" width="130" x="865" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="e1" style="endArrow=classic;html=1;rounded=0;" target="p1" value="Оплата услуг">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="p1" value="ПДн + сумма">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;rounded=0;" target="p2" value="Данные чека">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="d1" value="TCP/IP-OLE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="p3" value="Фискальные данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" edge="1" parent="1" source="p3" style="endArrow=classic;html=1;rounded=0;" target="d2" value="Платёж, ФИО">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" edge="1" parent="1" source="p3" style="endArrow=classic;html=1;rounded=0;" target="d3" value="Дублирование ПДн">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="To-Be" id="03_payment_to_be">
+    <mxGraphModel dx="1839" dy="1153" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;verticalAlign=top;" value="Граница: офис" vertex="1">
+          <mxGeometry height="700" width="1050" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Администратор" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1.0&#xa;Оплата" vertex="1">
+          <mxGeometry height="80" width="120" x="370" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="2.0&#xa;ККМ" vertex="1">
+          <mxGeometry height="80" width="100" x="640" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="3.0&#xa;1С (единый учёт)" vertex="1">
+          <mxGeometry height="80" width="140" x="915" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D1: ККМ" vertex="1">
+          <mxGeometry height="50" width="100" x="640" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;top=0;bottom=0;" value="D2: 1С + шлюз" vertex="1">
+          <mxGeometry height="50" width="130" x="920" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="e1" style="endArrow=classic;html=1;rounded=0;" target="p1" value="Оплата">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="e2" style="endArrow=classic;html=1;rounded=0;" target="p1" value="ID пациента, сумма [RBAC]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;rounded=0;" target="p2" value="Чек [сегмент сети]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="d1" value="OLE защищённый">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;rounded=0;" target="p3" value="Фискализация">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" edge="1" parent="1" source="p3" style="endArrow=classic;html=1;rounded=0;" target="d2" value="Платёж [audit, тег]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
